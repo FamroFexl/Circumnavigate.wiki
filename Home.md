@@ -11,7 +11,6 @@ Either view this video, or follow the instructions below for more detail:\
 2. Click on the "World" tab
 3. You should see a "Wrap World" setting at the bottom of the list. Click on it.
 4. Set the minimum and maximum values for the X and Z axis. Note the [Rules](https://github.com/FamroFexl/Circumnavigate/wiki#rules) below for requirements. For a demo, set the minimums to -16 and the maximums to 16. (Don't change the "Shifted Axis" and "Shift Amount" settings for now)
-5. I would recommend turning off all mobs in the game rules since their functionality isn't implemented yet. You can find these settings in the "More" tab under "Game Rules". Turn off all options under "Spawning".
 
 ## Rules
 **If invalid values are entered, or if these conditions are breached, the "World" -> "Wrap World" toggle will be OFF.**\
