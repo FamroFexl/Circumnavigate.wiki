@@ -4,13 +4,18 @@ For this explanation, we will use a world with limits (-16, 16) on the X and Z a
 # Mechanics
 
 ## World Limits
-Each Level/Dimension can be configured with individual limits. This functionality was required to make sure nether portals (which operate on a 8:1 overworld block ratio) don't under-cut or over-cut the overworld's limits.[1^]
+Each Level/Dimension can be configured with individual limits. This allows the nether to use different limits than the overworld so nether portals line up, and so the end can go on forever. This also allows custom limits for custom dimensions.
 
 ## Chunk Limits
-Because the coordinate (0, 0) starts on the north-west edge of chunk (0, 0), this means that chunk (0, 0) is part of the X+ and Z+ axis. This can be expressed as an algebraic limit with [-16, 16). It means that the edge of X- and Z- is chunk -16, and the edge of X+ and Z+ is chunk 15.
+World limits are defined in terms of chunks. This is required because it allows the server to simply swap out chunks for other chunks rather than generate new chunks composed of two separate chunks.
+
+When you enter in an axis' limit from -4 to 4 for example, the limit goes from the start of the minimum chunk (-4) to the start of the maximum chunk (4). This means chunk 4 isn't actually included. This is required because world coordinates start at chunk (0,0) on the north-west side of that chunk.
+![Chunk Graph](https://github.com/user-attachments/assets/41a402e3-5ea5-44da-b414-e3a4d20b647d)
+
 
 ## Chunk Loading
-1. When the player approaches a X+ axis bounds, the server sends chunk -16 from the X- axis.
+When the client requests a chunk, the server interprets that request relative to its limits.
+1. If the client requests 
 2. The client loads chunk -16 in place of chunk 16, because chunk 16 is the first wrapped chunk after the X+ bounds.
 3. This process continues. If the player crosses the bounds to the other side, only the server teleports the player to the other side. On the client, the player isn't teleported. This means that as soon as the player crosses the bounds once, their coordinates are now relatively equivalent to the server.[^2]
 
