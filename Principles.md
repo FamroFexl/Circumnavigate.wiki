@@ -29,4 +29,7 @@ If the client requires chunk `(-13,0)` the server also gives the client `(3,0)`.
 
 **Therefore, the actual chunk can be found by taking the remainder after dividing by the diameter of the X axis.**
 
+## Coordinate Wrapping
+When the client crosses over the limit, the server teleports the player to the other side. This allows collision systems and interaction distances to work properly. However, this teleportation does not take place on the client. Instead of teleporting, the client continues on, and the server compensates for this coordinate discrepancy by modifying the packets it sends the client.
+
 
