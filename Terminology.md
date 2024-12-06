@@ -1,12 +1,12 @@
 - <ins>**Position**</ins> is a stand-in for a `ChunkPos`, `SectionPos`, `BlockPos`, `Vec3i`, `Vec3`, etc. 
   
-  Basically, it is anything that uses a coordinate system in the world.<br/><br/>
+  Basically, it is anything that stores a coordinate in the world.<br/><br/>
 
 - <ins>**Border**</ins> is the invisible divider between two sides of a tiled world. 
 
   In the simplest explanation, it is the divider between the **North** and the **South** or the **East** and the **West** sides of a Minecraft world.<br/><br/>
 
-- <ins>**Upper/Lower (X/Z) Axis**</ins> refers to the _direction_ along an axis (and sometimes the axis itself). It is **NOT** referring to the sign of the coordinates along the axis.
+- <ins>**Upper/Lower (X/Z) Axis**</ins> refers to the _direction_ along an axis (and sometimes the axis itself).
 
   **Upper** and **Lower** can also be substituted for **Positive** and **Negative**.<br/><br/>
 
