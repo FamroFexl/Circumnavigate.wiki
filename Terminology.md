@@ -12,7 +12,7 @@
 
 - <ins>**Bounds/Limit**</ins> is a **Position** that describes the defined end of an axis in a direction. 
 
-  For example, the **Bounds** of a **Positive Axis** could be 32 and the **Bounds** of a **Negative Axis** could be 16.
+  For example, the **Bounds** of a **Upper Axis** could be 32 and the **Bounds** of a **Lower Axis** could be 16.
   
   In Circumnavigate, these **Bounds** are described using `ChunkPos` **Positions**.<br/><br/>
 
