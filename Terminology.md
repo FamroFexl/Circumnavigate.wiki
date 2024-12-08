@@ -24,8 +24,4 @@
 
   In a map editor, this **Position** will point to the same place.<br/><br/>
 
-- <ins>**Unwrapped Position**</ins> refers to a **Position** which is _relative_ to another **Position**.
-
-  Let's say you are standing on the edge of a **Border** and facing it. From your perspective, the blocks past that **Border** are an _extension_ of the blocks before the **Border**. If you are standing on block with a coordinate of 200, the block in front of you should have a coordinate of 201 and the block behind you should have a coordinate of 199 (or vice versa). 
-
-  In reality, those blocks aren't an extension past the **Border**, but on the complete opposite side of the world! It only looks like the blocks extend past the **Border** because they were _unwrapped_ relative to your perspective. 
+- <ins>**Unwrapped Position**</ins> refers to a **Position** which is _relative_ to another **Position**. This is best explained in [Principles](https://github.com/FamroFexl/Circumnavigate/wiki/Principles) under [Chunk Wrapping](https://github.com/FamroFexl/Circumnavigate/wiki/Principles#chunk-wrapping) and [Coordinate Wrapping](https://github.com/FamroFexl/Circumnavigate/wiki/Principles#chunk-wrapping)
