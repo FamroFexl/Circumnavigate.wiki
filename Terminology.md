@@ -20,7 +20,7 @@
 
   **Upper** and **Lower** can also be substituted for **Positive** and **Negative**.<br/><br/>
 
-- <ins>**Wrapped Position**</ins> refers to a **Position** which is _absolute_. This **Position** is valid irrespective if Circumnavigate is active or not. 
+- <ins>**Wrapped Position**</ins> refers to a **Position** which is _absolute_. This **Position** is valid irrespective if Circumnavigate is active or not. It is called a **Wrapped Position** because it wraps the **Position** around the world until it can be contained within the **Upper** and **Lower** **Bounds**.
 
   In a map editor, this **Position** will point to the same place.<br/><br/>
 
