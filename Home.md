@@ -16,7 +16,7 @@ Either view this video, or follow the instructions below for more detail:\
 **If invalid values are entered, or if these conditions are breached, the "World" -> "Wrap World" toggle will be OFF.**\
 \
 <ins>**Note that bounds are in chunks.**</ins>
-1. The minimum bound and the maximum bound combined cannot be less than 8.
+1. The minimum bound and the maximum bound combined cannot be less than 10.
 2. The minimum bound cannot be greater than the maximum bound
 
 ## Behavior
