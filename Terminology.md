@@ -15,7 +15,7 @@ In general, prefer the use of **Dimension** over **Level** as it isn't ambiguous
 
 - <ins>**Upper/Lower (X/Z) Axis**</ins> refers to the _direction_ along an axis (and sometimes the axis itself).<br/><br/>
 
-- <ins>**Bounds/Limit**</ins> is a **Position** that describes the defined end of an axis in a direction. 
+- <ins>**Bounds**</ins> is a **Position** that describes the defined end of an axis in a direction. 
 
   For example, the **Bounds** of a **Upper Axis** could be 32 and the **Bounds** of a **Lower Axis** could be 16.
   
