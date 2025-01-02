@@ -1,6 +1,6 @@
 - <ins>**Position**</ins> is a stand-in for a `ChunkPos`, `SectionPos`, `BlockPos`, `Vec3i`, `Vec3`, etc. 
   
-  Basically, it is anything that stores a coordinate in the **Diimension**.<br/><br/>
+  Basically, it is anything that stores a coordinate in the **Dimension**.<br/><br/>
 
 - <ins>**Dimension/Level**</ins> is a contiguous region with distinct properties. Some examples include **The Overworld**, **The Nether** and **The End**. 
 In general, prefer the use of **Dimension** over **Level** as it isn't ambiguous (see below).
