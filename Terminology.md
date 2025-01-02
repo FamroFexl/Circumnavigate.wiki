@@ -21,9 +21,7 @@ In general, prefer the use of **Dimension** over **Level** as it isn't ambiguous
   
   In Circumnavigate, these **Bounds** are described using `ChunkPos` **Positions**.<br/><br/>
 
-- <ins>**Upper/Lower (X/Z) Bounds**</ins> refers to the **Bounds** along an axis (and sometimes the axis itself), with the **Lower Bounds** always being less than the **Upper Bounds**.
-
-  **Upper** and **Lower** can also be substituted for **Positive** and **Negative**.<br/><br/>
+- <ins>**Upper/Lower (X/Z) Bounds**</ins> refers to the **Bounds** along an axis (and sometimes the axis itself), with the **Lower Bounds** always being less than the **Upper Bounds**.<br/><br/>
 
 - <ins>**Wrapped Position**</ins> refers to a **Position** which is _absolute_. This **Position** is valid irrespective if Circumnavigate is active or not. It is called a **Wrapped Position** because it wraps the **Position** around the **Dimension** until it can be contained within the **Upper** and **Lower** **Bounds**.
 
