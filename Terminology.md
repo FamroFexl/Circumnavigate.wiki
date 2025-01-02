@@ -3,8 +3,9 @@
   Basically, it is anything that stores a coordinate in the world.<br/><br/>
 
 - <ins>**Dimension/Level**</ins> is a coherent realm with distinct properties. Some examples include **The Overworld**, **The Nether** and **The End**. 
+In general, prefer the use of **Dimension** over **Level** as it isn't ambiguous (see below).
 
-  While the [minecraft.wiki](https://minecraft.wiki/w/Level) considers the term **Level** outdated compared to **Dimension**, it is still regularly in use in the official minecraft mappings and is an acceptable equivalent to **Dimension**. NEVER use the term **Level** when referring to a **World** in **Circumnavigate**. While the term may be generally considered ambiguous, the official minecraft mappings are consistent in their usage of the word as referring to a **Dimension**.<br/><br/>
+  While the [minecraft.wiki](https://minecraft.wiki/w/Level) considers the term **Level** outdated compared to **Dimension**, it is still regularly in use in the official minecraft mappings and is an acceptable equivalent to **Dimension**. <ins>NEVER</ins> use the term **Level** when referring to a **World** in **Circumnavigate**. While the term may be generally considered ambiguous, the official minecraft mappings are consistent in their usage of the word as referring to a **Dimension**.<br/><br/>
 
 - <ins>**World**</ins> is a universe containing multiple **Dimensions/Levels**.<br/><br/>
 
