@@ -13,9 +13,7 @@ In general, prefer the use of **Dimension** over **Level** as it isn't ambiguous
 
   In the simplest explanation, it is the divider between the **North** and the **South** or the **East** and the **West** sides of a Minecraft **Dimension**.<br/><br/>
 
-- <ins>**Upper/Lower (X/Z) Axis**</ins> refers to the _direction_ along an axis (and sometimes the axis itself).
-
-  **Upper** and **Lower** can also be substituted for **Positive** and **Negative**.<br/><br/>
+- <ins>**Upper/Lower (X/Z) Axis**</ins> refers to the _direction_ along an axis (and sometimes the axis itself).<br/><br/>
 
 - <ins>**Bounds/Limit**</ins> is a **Position** that describes the defined end of an axis in a direction. 
 
