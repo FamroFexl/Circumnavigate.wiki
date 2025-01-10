@@ -1,5 +1,4 @@
 # Principles
-For this explanation, we will use a world with limits (-4, 4) on the X and Z axis.
 
 # Mechanics
 
@@ -17,19 +16,29 @@ When you enter in an axis' limit from `-4` to `4` for example, the limit goes fr
 _Below you can see chunk coordinates in red and the `(0,0)` world coordinate in blue._
 ![Chunk Graph](https://github.com/user-attachments/assets/41a402e3-5ea5-44da-b414-e3a4d20b647d)
 
+## Coordinate Spaces
+Coordinates need to be handled differently on the client and server.
 
-## Chunk Wrapping
-When the client requires a chunk, the server interprets that chunk relative to its limits.
+Below are visual representations of the client's coordinate space (on the left) and the server's coordinate space (on the right). Each of the individual boxes in the grids represent the same wrapped world tiled onto a plane. 
 
-If the client requires chunk `(-5,0)` the server gives the client `(3,0)`. The chunk `(-5,0)` is really just `(3-8,0)`.
-![Untitled Diagram(3)](https://github.com/user-attachments/assets/62a19279-edde-4523-8ea0-67fa6947fc80)
+On the client side, the coordinate space stretches out forever, encompassing many boxes of the same world. This is how the "wrapping effect" is achieved.
 
-If the client requires chunk `(-13,0)` the server also gives the client `(3,0)`. The chunk `(-13,0)` is really just `(3-16,0)`.
-![Untitled Diagram(4)](https://github.com/user-attachments/assets/1da7307e-a146-4bb1-99b5-f610a6003265)
+On the server side, the coordinate space doesn't actually look like the picture, but the picture gives an idea how it operates.
 
-**Therefore, the actual chunk can be found by taking the remainder after dividing by the diameter of the X axis.**
+In both pictures, their center coordinate is (0,0).
 
-## Coordinate Wrapping
-When the client crosses over the limit, the server teleports the player to the other side. This allows collision systems and interaction distances to work properly. However, this teleportation does not take place on the client. Instead of teleporting, the client continues on, and the server compensates for this coordinate discrepancy by modifying the packets it sends the client.
+Translating between the server and the client:
+1. The server obtains the relative position of the client in the client's coordinate space. Because the client's render distance is limited to the minimum width of one of its grid's boxes, the server knows the client can only have one of every Wrapped Coordinate in its view.
+2. Based on this information, the server calculates the closest Unwrapped Coordinate to the client based on the Wrapped Coordinate it wants to translate. An Unwrapped Coordinate is just a multiple of the original Wrapped Coordinate, based on how many multiples of distance away from the original grid the client is.
+
+
+Translating between the client and the server:
+1. In basic terms, the server divides the client's coordinate by the size of its grid box and returns the remainder.
+
+<img src="https://github.com/user-attachments/assets/9b134701-e024-441d-93a6-4707eef10cdf" width="550" hspace="20">
+<img src="https://github.com/user-attachments/assets/b04e8a00-a529-4c94-b610-1a0c73d35b00" width="550">
+
+
+
 
 
