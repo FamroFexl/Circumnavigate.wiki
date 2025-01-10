@@ -19,7 +19,7 @@ _Below you can see chunk coordinates in red and the `(0,0)` world coordinate in 
 ## Coordinate Spaces
 Coordinates need to be handled differently on the client and server.
 
-Below are visual representations of the client's coordinate space (on the left) and the server's coordinate space (on the right). Each of the individual boxes in the grids represent the same wrapped world tiled onto a plane. 
+Below are visual representations of the client's coordinate space (on the left/top) and the server's coordinate space (on the right/bottom). Each of the individual boxes in the grids represent the same wrapped world tiled onto a plane. 
 
 On the client side, the coordinate space stretches out forever, encompassing many boxes of the same world. This is how the "wrapping effect" is achieved.
 
