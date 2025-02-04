@@ -1,5 +1,5 @@
 ## Debug Keys
-These keys are available when the `-Denv=dev` environment variable is set (in IntelliJ default run config)
+These keys are available when the `-Denv=dev` environment variable is set (automatically set in IntelliJ default run config)
 
 ### `F3+?` Keys
 * **E**: SectionPaths
